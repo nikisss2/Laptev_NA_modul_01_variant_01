@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ConverterApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/figma_blue</item>
+        <item name="colorPrimaryDark">@color/figma_blue_dark</item>
+        <item name="android:windowBackground">@color/figma_blue</item>
+        <item name="android:statusBarColor">@color/figma_blue_dark</item>
+    </style>
+</resources>
