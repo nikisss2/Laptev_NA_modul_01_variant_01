@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лаптев НА_модуль 01_вариант 01</string>
+    <string name="title_app">Конвертер единиц\nинформации</string>
+    <string name="btn_enter">Начать</string>
+    <string name="btn_calculate">Вычислить</string>
+    <string name="btn_next">Подробнее</string>
+    <string name="btn_back">Назад</string>
+    <string name="hint_value">Введите число</string>
+    <string name="hint_result">Результат</string>
+    <string name="label_from">Из</string>
+    <string name="label_to">В</string>
+    <string name="error_empty">Введите число</string>
+    <string-array name="info_units">
+        <item>Байт</item>
+        <item>Килобайт</item>
+        <item>Мегабайт</item>
+        <item>Гигабайт</item>
+    </string-array>
+</resources>
